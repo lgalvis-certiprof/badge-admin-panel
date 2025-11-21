@@ -8,105 +8,148 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 215 25% 97%;
-    --foreground: 215 20% 15%;
+    /* Atlassian-inspired color palette */
+    --background: 0 0% 100%;
+    --foreground: 223 12% 12%;
 
     --card: 0 0% 100%;
-    --card-foreground: 215 20% 15%;
+    --card-foreground: 223 12% 12%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 215 20% 15%;
+    --popover-foreground: 223 12% 12%;
 
-    --primary: 217 91% 60%;
+    /* Primary: Atlassian Blue */
+    --primary: 214 100% 40%;
     --primary-foreground: 0 0% 100%;
+    --primary-hover: 214 100% 35%;
+    --primary-light: 214 100% 96%;
 
-    --secondary: 215 20% 93%;
-    --secondary-foreground: 215 20% 15%;
+    /* Secondary: Neutral blue-grays */
+    --secondary: 210 16% 96%;
+    --secondary-foreground: 223 12% 25%;
+    --secondary-hover: 210 16% 92%;
 
-    --muted: 215 20% 93%;
-    --muted-foreground: 215 15% 45%;
+    --muted: 210 16% 98%;
+    --muted-foreground: 223 12% 45%;
 
-    --accent: 217 91% 60%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 210 16% 96%;
+    --accent-foreground: 223 12% 25%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 215 20% 88%;
-    --input: 215 20% 88%;
-    --ring: 217 91% 60%;
-
-    --radius: 0.75rem;
-
-    --success: 142 76% 36%;
+    /* Atlassian state colors */
+    --success: 120 65% 35%;
     --success-foreground: 0 0% 100%;
-
-    --warning: 38 92% 50%;
-    --warning-foreground: 0 0% 100%;
-
-    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%) 0%, hsl(217 91% 50%) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(215 25% 99%) 0%, hsl(215 25% 97%) 100%);
+    --success-light: 120 65% 95%;
     
-    --shadow-sm: 0 1px 2px 0 hsl(215 20% 15% / 0.05);
-    --shadow-md: 0 4px 6px -1px hsl(215 20% 15% / 0.1);
-    --shadow-lg: 0 10px 15px -3px hsl(215 20% 15% / 0.1);
+    --warning: 35 100% 50%;
+    --warning-foreground: 223 12% 12%;
+    --warning-light: 35 100% 95%;
     
-    --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 215 20% 25%;
-    --sidebar-primary: 217 91% 60%;
+    --info: 214 100% 40%;
+    --info-foreground: 0 0% 100%;
+    --info-light: 214 100% 96%;
+    
+    --destructive: 0 87% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-light: 0 87% 95%;
+
+    /* Additional Atlassian colors */
+    --brand-purple: 270 75% 60%;
+    --brand-teal: 180 65% 40%;
+    --brand-orange: 25 95% 55%;
+
+    --border: 210 16% 93%;
+    --input: 210 16% 93%;
+    --ring: 214 100% 40%;
+
+    --radius: 0.5rem;
+
+    /* Atlassian-style sidebar */
+    --sidebar-background: 223 12% 7%;
+    --sidebar-foreground: 210 16% 85%;
+    --sidebar-primary: 214 100% 40%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 215 25% 97%;
-    --sidebar-accent-foreground: 215 20% 15%;
-    --sidebar-border: 215 20% 90%;
-    --sidebar-ring: 217 91% 60%;
+    --sidebar-accent: 223 12% 12%;
+    --sidebar-accent-foreground: 210 16% 90%;
+    --sidebar-border: 223 12% 15%;
+    --sidebar-ring: 214 100% 40%;
+
+    /* Atlassian shadows */
+    --shadow-subtle: 0 1px 3px 0 hsl(223 12% 12% / 0.08), 0 1px 2px -1px hsl(223 12% 12% / 0.08);
+    --shadow-medium: 0 4px 6px -1px hsl(223 12% 12% / 0.12), 0 2px 4px -2px hsl(223 12% 12% / 0.12);
+    --shadow-large: 0 10px 15px -3px hsl(223 12% 12% / 0.15), 0 4px 6px -4px hsl(223 12% 12% / 0.15);
+    --shadow-primary: 0 4px 14px 0 hsl(214 100% 40% / 0.2);
+
+    /* Atlassian gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(214 100% 40%), hsl(214 100% 35%));
+    --gradient-secondary: linear-gradient(135deg, hsl(210 16% 98%), hsl(210 16% 95%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(210 16% 99%));
   }
 
   .dark {
-    --background: 215 28% 10%;
-    --foreground: 215 20% 98%;
+    --background: 223 12% 7%;
+    --foreground: 210 16% 95%;
 
-    --card: 215 25% 12%;
-    --card-foreground: 215 20% 98%;
+    --card: 223 12% 9%;
+    --card-foreground: 210 16% 95%;
 
-    --popover: 215 25% 12%;
-    --popover-foreground: 215 20% 98%;
+    --popover: 223 12% 9%;
+    --popover-foreground: 210 16% 95%;
 
-    --primary: 217 91% 60%;
+    --primary: 214 100% 50%;
     --primary-foreground: 0 0% 100%;
+    --primary-hover: 214 100% 55%;
+    --primary-light: 214 100% 15%;
 
-    --secondary: 215 25% 16%;
-    --secondary-foreground: 215 20% 98%;
+    --secondary: 223 12% 15%;
+    --secondary-foreground: 210 16% 85%;
+    --secondary-hover: 223 12% 20%;
 
-    --muted: 215 25% 16%;
-    --muted-foreground: 215 15% 65%;
+    --muted: 223 12% 12%;
+    --muted-foreground: 210 16% 60%;
 
-    --accent: 217 91% 60%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 223 12% 15%;
+    --accent-foreground: 210 16% 85%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 215 25% 20%;
-    --input: 215 25% 20%;
-    --ring: 217 91% 60%;
-
-    --success: 142 76% 36%;
+    /* Dark mode state colors */
+    --success: 120 65% 45%;
     --success-foreground: 0 0% 100%;
+    --success-light: 120 65% 15%;
+    
+    --warning: 35 100% 60%;
+    --warning-foreground: 223 12% 12%;
+    --warning-light: 35 100% 15%;
+    
+    --info: 214 100% 50%;
+    --info-foreground: 0 0% 100%;
+    --info-light: 214 100% 15%;
+    
+    --destructive: 0 87% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-light: 0 87% 15%;
 
-    --warning: 38 92% 50%;
-    --warning-foreground: 0 0% 100%;
+    --border: 223 12% 18%;
+    --input: 223 12% 18%;
+    --ring: 214 100% 50%;
 
-    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%) 0%, hsl(217 91% 50%) 100%);
-    --gradient-subtle: linear-gradient(180deg, hsl(215 28% 12%) 0%, hsl(215 28% 10%) 100%);
-
-    --sidebar-background: 215 25% 12%;
-    --sidebar-foreground: 215 20% 85%;
-    --sidebar-primary: 217 91% 60%;
+    --sidebar-background: 223 12% 5%;
+    --sidebar-foreground: 210 16% 80%;
+    --sidebar-primary: 214 100% 50%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 215 25% 16%;
-    --sidebar-accent-foreground: 215 20% 98%;
-    --sidebar-border: 215 25% 20%;
-    --sidebar-ring: 217 91% 60%;
+    --sidebar-accent: 223 12% 10%;
+    --sidebar-accent-foreground: 210 16% 85%;
+    --sidebar-border: 223 12% 12%;
+    --sidebar-ring: 214 100% 50%;
+
+    /* Dark shadows */
+    --shadow-subtle: 0 1px 3px 0 hsl(0 0% 0% / 0.3), 0 1px 2px -1px hsl(0 0% 0% / 0.3);
+    --shadow-medium: 0 4px 6px -1px hsl(0 0% 0% / 0.3), 0 2px 4px -2px hsl(0 0% 0% / 0.3);
+    --shadow-large: 0 10px 15px -3px hsl(0 0% 0% / 0.3), 0 4px 6px -4px hsl(0 0% 0% / 0.3);
+    --shadow-primary: 0 4px 14px 0 hsl(214 100% 50% / 0.3);
+
+    /* Dark gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(214 100% 50%), hsl(214 100% 45%));
+    --gradient-secondary: linear-gradient(135deg, hsl(223 12% 12%), hsl(223 12% 9%));
+    --gradient-subtle: linear-gradient(180deg, hsl(223 12% 9%), hsl(223 12% 7%));
   }
 }
 
@@ -116,6 +159,126 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  /* Typography improvements - Atlassian style */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight text-foreground;
+  }
+
+  h1 { @apply text-2xl leading-tight; }
+  h2 { @apply text-xl leading-tight; }
+  h3 { @apply text-lg leading-snug; }
+  h4 { @apply text-base leading-snug; }
+  
+  /* Atlassian-inspired utility classes */
+  .text-atlassian-primary {
+    color: hsl(var(--primary));
+  }
+
+  .text-atlassian-secondary {
+    color: hsl(var(--muted-foreground));
+  }
+
+  .bg-atlassian-subtle {
+    background-color: hsl(var(--muted));
+  }
+
+  .shadow-atlassian {
+    box-shadow: var(--shadow-subtle);
+  }
+
+  .shadow-atlassian-md {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-atlassian-lg {
+    box-shadow: var(--shadow-large);
+  }
+
+  .shadow-atlassian-primary {
+    box-shadow: var(--shadow-primary);
+  }
+
+  /* Atlassian-style hover effects */
+  .hover-atlassian {
+    transition: all 0.15s ease-in-out;
+  }
+
+  .hover-atlassian:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-medium);
+  }
+
+  /* Status indicators */
+  .status-success {
+    background-color: hsl(var(--success-light));
+    color: hsl(var(--success));
+    border: 1px solid hsl(var(--success) / 0.2);
+  }
+
+  .status-warning {
+    background-color: hsl(var(--warning-light));
+    color: hsl(var(--warning-foreground));
+    border: 1px solid hsl(var(--warning) / 0.2);
+  }
+
+  .status-info {
+    background-color: hsl(var(--info-light));
+    color: hsl(var(--info));
+    border: 1px solid hsl(var(--info) / 0.2);
+  }
+
+  .status-error {
+    background-color: hsl(var(--destructive-light));
+    color: hsl(var(--destructive));
+    border: 1px solid hsl(var(--destructive) / 0.2);
+  }
+
+  /* Gradient backgrounds */
+  .bg-gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .bg-gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+
+  .bg-gradient-subtle {
+    background: var(--gradient-subtle);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
